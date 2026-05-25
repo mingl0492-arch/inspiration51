@@ -1,0 +1,7 @@
+v1.0.4 修复内容
+
+1. 修复重命名数据/标签后，灵感块内容编辑区短暂无法获得光标的问题。
+2. 标签重命名后不再调用 renderCanvas() 重建整个画布，只刷新现有灵感块上的标签文字。
+3. 灵感块拖拽时保存 pointerId，并在 pointerup 时显式 releasePointerCapture，避免 Electron/Chromium 焦点状态卡住。
+4. 富文本编辑区 pointerdown/click 后会在下一帧主动 focus，提升 Electron 下输入稳定性。
+5. 根目录新增 build-windows.workflow.yml，方便网页上传漏掉 .github 时手动复制。

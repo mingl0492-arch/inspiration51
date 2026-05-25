@@ -1,0 +1,6 @@
+v1.0.5 更新内容
+
+1. 数据存储路径改为应用安装目录下的 data/inspiration-data.json。
+2. 复制整个安装目录到另一台电脑时，可以同时带走软件和数据。
+3. 首次启动会尝试从旧版 Electron userData 目录自动迁移 inspiration-data.json。
+4. NSIS 安装配置保持非全局安装 perMachine=false，建议安装到当前用户可写目录。
